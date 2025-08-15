@@ -1,0 +1,72 @@
+{
+    "nodes": [
+        {
+            "id": "R1",
+            "type": "router",
+            "ip": "",
+            "mtu": ""
+        },
+        {
+            "id": "R1:GigabitEthernet0/0",
+            "type": "interface",
+            "ip": "192.168.1.1",
+            "mtu": "1500"
+        },
+        {
+            "id": "R1:GigabitEthernet0/1",
+            "type": "interface",
+            "ip": "10.0.0.1",
+            "mtu": "1500"
+        },
+        {
+            "id": "R2",
+            "type": "router",
+            "ip": "",
+            "mtu": ""
+        },
+        {
+            "id": "R2:GigabitEthernet0/0",
+            "type": "interface",
+            "ip": "192.168.1.1",
+            "mtu": "1500"
+        },
+        {
+            "id": "R2:GigabitEthernet0/1",
+            "type": "interface",
+            "ip": "10.0.0.1",
+            "mtu": "1500"
+        }
+    ],
+    "links": [
+        {
+            "source": "R1",
+            "target": "R1:GigabitEthernet0/0",
+            "type": "unknown"
+        },
+        {
+            "source": "R1",
+            "target": "R1:GigabitEthernet0/1",
+            "type": "unknown"
+        },
+        {
+            "source": "R1:GigabitEthernet0/0",
+            "target": "R2:GigabitEthernet0/0",
+            "type": "link"
+        },
+        {
+            "source": "R1:GigabitEthernet0/1",
+            "target": "R2:GigabitEthernet0/1",
+            "type": "link"
+        },
+        {
+            "source": "R2",
+            "target": "R2:GigabitEthernet0/0",
+            "type": "unknown"
+        },
+        {
+            "source": "R2",
+            "target": "R2:GigabitEthernet0/1",
+            "type": "unknown"
+        }
+    ]
+}
